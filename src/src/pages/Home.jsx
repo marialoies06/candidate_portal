@@ -3,10 +3,10 @@ import '../styles/Home.css'
 
 function Home() {
   const fileInputRef = React.useRef(null);
-  const [files, setFiles] = React.useState([]); // ✅ fixed variable name
+  const [files, setFiles] = React.useState([]); 
 
   const handleButtonClick = () => {
-    fileInputRef.current.click(); // Open file picker
+    fileInputRef.current.click(); 
   };
 
   const handleFileChange = (event) => {
