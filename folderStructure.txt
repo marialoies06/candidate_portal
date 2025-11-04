@@ -1,0 +1,58 @@
+src/
+├── components/
+│   ├── ui/              # Reusable Bootstrap components
+│   │   ├── CustomButton.jsx
+│   │   ├── CustomCard.jsx
+│   │   └── Navigation.jsx
+│   ├── layout/          # Layout components
+│   │   ├── Header.jsx
+│   │   ├── Footer.jsx
+│   │   └── Sidebar.jsx
+│   └── forms/           # Form components
+│       ├── LoginForm.jsx
+│       └── ContactForm.jsx
+├── pages/               # Page components
+│   ├── Home.jsx
+│   ├── About.jsx
+│   └── Contact.jsx
+├── hooks/               # Custom hooks
+├── utils/               # Utility functions
+├── assets/              # Images, icons
+├── styles/              # Custom CSS overrides
+│   └── custom.scss      # Optional: for SCSS customization
+├── App.jsx
+└── main.jsx
+
+
+
+
+
+
+
+
+
+
+2
+
+
+
+
+
+frontend/
+├── public/                 # Static files
+├── src/
+│   ├── components/         # Reusable components
+│   │   ├── ui/            # Base UI components
+│   │   └── forms/         # Form components
+│   ├── features/           # Feature-based organization
+│   │   ├── auth/
+│   │   ├── users/
+│   │   └── products/
+│   ├── hooks/              # Custom React hooks
+│   ├── services/           # API service calls
+│   ├── stores/             # State management (Zustand/Redux)
+│   ├── utils/              # Helper functions
+│   ├── types/              # TypeScript definitions
+│   ├── assets/             # Images, styles, fonts
+│   └── App.jsx
+└── package.json
